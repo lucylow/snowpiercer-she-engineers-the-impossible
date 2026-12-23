@@ -25,6 +25,12 @@ Its central theme is that engineering is not simply about designing machines. It
 
 **The project also celebrates women in engineering and challenges the idea that extreme technical problems are beyond the reach of the next generation of women scientists and engineers.**
 
+![](https://github.com/lucylow/snowpiercer-she-engineers-the-impossible/blob/main/654.png?raw=true)
+
+![](https://github.com/lucylow/snowpiercer-she-engineers-the-impossible/blob/main/53.png?raw=true)
+
+![](https://github.com/lucylow/snowpiercer-she-engineers-the-impossible/blob/main/543.png?raw=true)
+
 ---
 
 # Table of Contents
